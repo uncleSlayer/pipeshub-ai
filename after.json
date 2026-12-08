@@ -1,0 +1,24 @@
+{
+ "label": "after",
+ "results": [
+  {
+   "trigger": "schedule-agent-picker",
+   "triggerBox": {
+    "x": 847,
+    "y": 166,
+    "width": 566,
+    "height": 32
+   },
+   "menuBox": {
+    "x": 847,
+    "y": 202,
+    "width": 566,
+    "height": 144
+   },
+   "gapBelowTriggerPx": 4,
+   "leftOffsetPx": 0,
+   "menuInsidePanel": true
+  }
+ ],
+ "pageErrors": []
+}
